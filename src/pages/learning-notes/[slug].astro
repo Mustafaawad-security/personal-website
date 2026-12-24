@@ -1,7 +1,7 @@
 ---
 import Header from "../../components/Header.astro";
 import Footer from "../../components/Footer.astro";
-import Global from "../../styles/global.astro";
+import "../../styles/content.css";
 import { getCollection, render } from "astro:content";
 
 export async function getStaticPaths() {
@@ -23,7 +23,6 @@ const { Content } = await render(note);
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <title>{note.data.title}</title>
-    <Global />
   </head>
   <body>
     <div class="container">
