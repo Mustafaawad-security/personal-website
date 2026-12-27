@@ -44,17 +44,14 @@
       .hero {
         display: grid;
         box-sizing: border-box;
-        max-width: 1300px;
-        max-height: 1200px;
         overflow: hidden;
         justify-items: start;
-        grid-template-columns: 1fr;
-        grid-template-rows: 1fr 2fr;
+	grid-template-columns: 1fr;
+	/**grid-template-rows: 1fr 1fr;**/
         grid-template-areas:
           "title"
-          "list";
-        gap: 20px;
-        padding: 4rem 0;
+	"list";
+	padding: 4rem 0;
       }
 
       /** .badge {
@@ -95,11 +92,9 @@
 
       .title {
         grid-area: title;
-        height: 30px;
       }
 
-      .description {
-        grid-area: description;
+      .description { 
         font-size: 0.98rem;
         color: #555;
         max-width: 520px;
