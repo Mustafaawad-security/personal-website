@@ -1,0 +1,135 @@
+    <style>
+      .features {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 2rem;
+        margin-top: 3rem;
+      }
+
+      .feature-card {
+        display: block;
+        background: white;
+        padding: 2rem;
+        border-radius: 16px;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        color: inherit;
+        text-decoration: none;
+        transition: transform 0.3s ease;
+      }
+
+      .feature-card:hover {
+        transform: translateY(-4px);
+      }
+
+      .feature-icon {
+        width: 48px;
+        height: 48px;
+        background: #f3f3f3;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 1.5rem;
+        font-size: 1.5rem;
+      }
+
+      .feature-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 0.75rem;
+      }
+
+      .feature-desc {
+        color: #555;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+     .feature-meta {
+        color: #d4d4d4;
+        font-size: 0.85rem;
+	line-height: 1.6;
+     }
+     .feature-minread {
+	margin: 10px;
+     }
+     .feature-tags {
+        color: #555;
+        font-size: 0.95rem;
+        line-height: 1.6;
+     }
+     
+      .buttons {
+        display: flex;
+        gap: 1.2rem;
+        align-items: center;
+      }
+
+      .btn {
+        padding: 0.9rem 1.8rem;
+        border-radius: 12px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+        border: none;
+        transition: all 0.2s ease;
+      }
+
+      .btn-primary {
+        background: #0d0d0d;
+        color: white;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+      }
+
+      .btn-primary:hover {
+        background: #262626;
+      }
+      .tag {
+	      margin: 10px; 
+	      border: 1px solid #e5e5e5; 
+	      padding: 4px 10px; 
+	      border-radius: 4px; 
+	      font-size: 0.85rem; 
+	      color: #555;
+	      background: #fff;
+	}
+    </style>
+
+          <div class="features">
+            {notes.map((note) => (
+	    <a class="feature-card" href={`/write-ups/${note.id}`} >
+                <h3 class="feature-title">{note.data.title}</h3>
+		<p class="feature-desc">{note.data.description}</p>
+		<br/>
+		<div class="feature-tags">{note.data.tags?.map((tag) => (<span class="tag">{tag}</span>))}
+		</div>
+		<br/>
+		<div class="feature-meta">
+		<p>{note.data.date.toLocaleDateString("en-GB")}  
+		<span class="feature-minread">{note.data.minRead}</span>
+		</p>
+		</div>
+              </a>
+            ))}
+          </div>
+          <!-- <div class="features">
+            <div class="feature-card">
+              <h3 class="feature-title">Note-1</h3>
+              <p class="feature-desc">12/06/2026</p>
+            </div>
+            <div class="feature-card">
+              <h3 class="feature-title">Note-2</h3>
+              <p class="feature-desc">16/06/2026</p>
+            </div>
+            <div class="feature-card">
+              <h3 class="feature-title">Note-3</h3>
+              <p class="feature-desc">18/06/2026</p>
+            </div>
+          </div> -->
+
+          <!-- <div style="margin-top: 3rem;">
+            <div class="buttons">
+              <button class="btn btn-primary">开始使用</button>
+            </div>
+          </div> -->
+
