@@ -2,8 +2,9 @@
 title: "AWS Business Cloud Infrastructure"
 date: 2026-12-27
 description: "Designing, deploying and securing a fictional business's AWS cloud infrastructure, covering networking, application deployment, automation, monitoring and security."
-tags: ["Networking", "Cloud"]
+tags: ["networking", "cloud"]
 ---
+
 **Project status:** Proposed / Initial planning
 
 This project is currently in its planning and development stage. I have not yet covered enough of the relevant Cloud and Network+ material to finalise its requirements and design. Therefore, the project's requirements, scope and implementation approach are subject to change.
