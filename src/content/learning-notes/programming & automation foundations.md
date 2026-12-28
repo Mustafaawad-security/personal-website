@@ -5,7 +5,6 @@ tags: ["Programming", "Automation"]
 ---
 
 # Introduction
-
 ## Important Definitions
 
 **Programming** is the process of designing and writing instructions that a computer can execute to perform specific tasks.It involves translating problems and requirements into logical instructions using programming languages, enabling the development of software.
@@ -22,8 +21,6 @@ For these reasons, I prioritised learning, applying and practising programming t
 Python was selected as the starting programming language based on its readability, relatively straightforward syntax and versatility. It is widely recommended as an entry point into programming because its accessible syntax allows learners to focus on understanding fundamental programming concepts and developing problem-solving skills without initially dealing with excessive language complexity.
 
 # Programming Architecture Overview 
-
-with scroll links
 
 Here is an overall architectural model of programming that I have been developing throughout my learning process. I find that organising programming concepts in this way helps me reason about how they relate to and interact with one another, rather than treating them as isolated topics. 
 
@@ -91,7 +88,6 @@ I won't explore these differences this learning note. Instead, I'll treat them a
 ## The Programming Foundation
 ### Data
 #### Data Types
- 
  Programming involves working with different types of data. Python provides several built-in data types, including:
 
 - Numbers:
@@ -109,8 +105,10 @@ I won't explore these differences this learning note. Instead, I'll treat them a
     - Dictionaries (`dict`): Mutable collections of key-value pairs, where each key maps to a corresponding value.
 
 **Mutability:** Describes whether an object can be modified after its creation. Mutable objects, such as lists, dictionaries and sets, can be modified, whereas immutable objects, such as integers, floats, strings and tuples, cannot have their contents changed after creation. However, variables referencing immutable objects can still be reassigned to different objects.
-#### Variables and Constants
 
+
+
+#### Variables and Constants
 allowing values to be referenced, reused and reassigned throughout a program. Alternatively, values can be assigned to constants, which are intended to remain unchanged throughout the program's execution (immutable).
 
 Using values directly throughout a program (hardcoding) can make code harder to maintain. If the same value is used in multiple places, changing it requires locating and updating each occurrence individually. This also makes it harder to identify where and how a particular value is used.
