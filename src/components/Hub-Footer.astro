@@ -34,20 +34,7 @@
 		    border-top: 1px solid #d4a5a5; 
         }
 
-/**========================
-6. RESPONSIVE DESIGN
-   =====================**/
 
-        @media (max-width: 815px) {
-
-          .footer-content-container {
-            display: flex;
-            flex-direction: column;
-            width: 100%;
-            align-items: center;
-            justify-content: None;
-          }
-        }
 
         .footer-content {
             display: flex;
@@ -107,6 +94,34 @@
                 justify-content: space-between;
             }
         }**/
+/**========================
+6. RESPONSIVE DESIGN
+   =====================**/
+
+        @media (max-width: 815px) {
+
+          .footer-content-container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            align-items: center;
+            justify-content: None;
+          }
+        }
+
+        @media (max-width: 425px) {
+        .footer-nav ul,
+        .footer-social ul {
+            display: flex;
+            gap: 1.5rem;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            justify-content: center;
+            flex-wrap: wrap;
+            opacity: 0.9;
+        }
+        }
     </style>
     <footer class="footer-snippet" role="contentinfo">
     <hr/ class="footer-separator">
