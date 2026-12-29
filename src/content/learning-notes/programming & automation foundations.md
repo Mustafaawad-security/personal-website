@@ -31,22 +31,22 @@ Here is an overall architectural model of programming that I have been developin
 
 represents the fundamental nature of programming: performing computations on data. Computation involves applying different types of operations to manipulate and process data. These include:
 
-- **Arithmetic operations:** Performing mathematical calculations.
-- **Comparison operations:** Comparing values to determine their relationship.
-- **Logical operations:** Combining or negating Boolean conditions.
+>- **Arithmetic operations:** Performing mathematical calculations.
+>- **Comparison operations:** Comparing values to determine their relationship.
+>- **Logical operations:** Combining or negating Boolean conditions.
 
 Data can take various forms and types, including numerical values, text and collections of values, such as lists and dictionaries.
 
-### Control Flow
+## Control Flow
 
 In programming, instructions are generally executed sequentially, one at a time, following the order in which they appear in the code. Control flow determines whether particular blocks of code are executed and whether they should be repeated, allowing certain instructions to be skipped or executed multiple times based on specified conditions. This is primarily achieved through two mechanisms:
 
-- **Loops:** Repeat a block of instructions for a specified number of iterations or while a particular condition is satisfied.
-- **Conditionals:** Determine whether a block of instructions should be executed based on whether specified conditions are met.
+>- Loops: Repeat a block of instructions for a specified number of iterations or while a particular condition is satisfied.
+>- Conditionals: Determine whether a block of instructions should be executed based on whether specified conditions are met.
 
 I considered including **comments** in this category, but decided against it because comments are not executable instructions and are ignored by the interpreter during program execution. Unlike loops and conditionals, they do not influence the execution of a program. Instead, comments serve as annotations to explain and document code, making them more appropriately categorised under Development Practices.
 
-### Abstractions
+## Abstractions
 
 Abstraction helps manage complexity by hiding unnecessary implementation details and exposing only the functionality needed to use a component. When code needs to be reused across a file or project, abstractions such as **functions** and **classes** allow functionality to be organised into reusable components rather than repeatedly writing the same instructions.
 
@@ -58,11 +58,11 @@ These components can be organised into separate files, known as **modules**, and
 | Classes   | Define structures (blueprints) for creating objects that encapsulate related data (attributes) and behaviour (methods). |
 | Modules   | Organise code into separate files that can be imported.                                                                 |
 
-### Execution Environments
+## Execution Environments
 
 Programs may require different package and dependency versions, which can conflict with those installed system-wide. **Virtual environments** isolate project-specific packages and dependencies to prevent such conflicts. Additionally, programs may need restricted access to system resources and permissions, particularly in cases involving AI agents. **Sandboxing** provides an isolated execution environment that restricts access to resources.
 
-### Development Practices 
+## Development Practices 
 
 Development Practices refer to the methods and conventions used to develop, organise and maintain software. 
 
@@ -75,7 +75,7 @@ Development Practices refer to the methods and conventions used to develop, orga
 3. **Testing / Debugging**: **:** Involves verifying that code behaves as expected, identifying errors and investigating their causes. This includes testing different inputs and scenarios, using assertions and automated tests to validate functionality, and applying debugging techniques to locate and correct errors.
 4. **Implementation**: Involves translating a problem or set of requirements into a working program. This includes planning the solution using techniques such as pseudocode, determining the appropriate logic, tools and programming constructs, and implementing them to achieve the intended results. 
 
-### Programming Language Specific Properties
+## Programming Language Specific Properties
 
 Programming languages differ in how they operate internally, manage memory and utilise system resources. They also differ in what they abstract, expose and handle automatically, and what responsibilities they leave to the developer.
 
@@ -90,15 +90,15 @@ I won't explore these differences this learning note. Instead, I'll treat them a
 #### Data Types
  Programming involves working with different types of data. Python provides several built-in data types, including:
 
-- Numbers:
+- **Numbers:**
     - Integers (`int`): Represent whole numbers without decimal points.
     - Floats (`float`): Represent floating-point numbers, including decimal values.
     - Complex (`complex`): Represent complex numbers consisting of real and imaginary components.
-- Text:
+- **Text:**
     - Strings (`str`): Represent sequences of characters used to store text.
     - Formatted strings (f-strings): A string formatting mechanism that allows expressions and variables to be embedded directly within strings. They are not a separate data type.
-- Boolean (`bool`): Represent logical values of `True` and `False`. They are primarily used in comparisons and logical operations to evaluate conditions. In Python, `True` and `False` also correspond numerically to `1` and `0`, respectively.
-- Collections: Allow multiple values to be grouped and stored within a single data structure
+- **Boolean:** (`bool`) Represent logical values of `True` and `False`. They are primarily used in comparisons and logical operations to evaluate conditions. In Python, `True` and `False` also correspond numerically to `1` and `0`, respectively.
+- **Collections:** Allow multiple values to be grouped and stored within a single data structure
     - Lists (`list`): Ordered, mutable collections of items that can contain different data types.
     - Tuples (`tuple`): Ordered, immutable collections of items whose elements cannot be reassigned after creation.
     - Sets (`set`): Unordered collections of unique elements that do not contain duplicates.
@@ -145,37 +145,34 @@ As established in the Programming Architecture Overview, computation involves ap
 An expression is a segment of code consisting of values, variables, operators or other components that Python evaluates to produce a value.
 
 **Simple Expressions:** Expressions that directly represent a value or reference a value through a variable, without combining multiple operands through an operator.
-- **Literal:** Directly represents a value written into the code.
-- **Variable:** A named reference to an object or value.
+>- Literal: Directly represents a value written into the code.
+>- Variable: A named reference to an object or value.
 
 **Compound Expressions:** Combine multiple components, such as literals, variables and operators, to perform operations and produce a value.
 
-A compound expression can contain:
-
-- **Operands:** Values or expressions on which an operator performs an operation.
-- **Operators:** Symbols or keywords that specify the operation to be performed.
-- **Operation:** The computation performed using the operator and its operands.
-- **Produced Value:** The result obtained when an expression is evaluated.
+>- Operands: Values or expressions on which an operator performs an operation.
+>- Operators: Symbols or keywords that specify the operation to be performed.
+>- Operation: The computation performed using the operator and its operands.
+>- Produced Value: The result obtained when an expression is evaluated.
 
 ![[Pasted image 20261209193347.png]]
 
 #### Algorithm
 
-at it's core is a defined sequence of steps for solving a problem or accomplishing a task.
+At it's core is a defined sequence of steps for solving a problem or accomplishing a task.
 
->[!Example]
->Algorithm Schematic:
+>**Algorithm Schematic:**
 >
->Objective: Calculate the average of two numbers.
+>**Objective:** Calculate the average of two numbers.
 >
->Steps:
+>**Steps:**
 >1. Obtain the first number.
 >2. Obtain the second number.
 >3. Add both numbers together.
 >4. Divide the result by 2.
 >5. Display the average.
 >
->Python implementation:
+>**Python implementation:**
 >```python
 ># 1
 >num1 = 10
@@ -200,7 +197,7 @@ This is primarily achieved through two mechanisms:
 
 **Comparison operators:** Used to compare values and determine whether a particular condition is satisfied. They evaluate to a Boolean result (`True` or `False`), which can then be used to determine whether a code block should execute.
 
-Here are the comparison operators:
+Here are the **comparison operators**:
 
 ```python
 ==  # Equal to
@@ -363,16 +360,16 @@ Notice that we didn't need to write the addition computation again when calling 
 
 **Parameters vs Arguments**:
 
-Although the terms are sometimes used interchangeably in informal discussions, they have distinct meanings:
-- **Parameters:** The names specified in the function definition that represent the inputs a function can receive.
-- **Arguments:** The actual values or expressions supplied when calling the function.
+Although the terms are sometimes used interchangeably in informal discussions, **they have distinct meanings**:
+>- Parameters: The names specified in the function definition that represent the inputs a function can receive.
+>- Arguments: The actual values or expressions supplied when calling the function.
 
-When defining functions, we can specify required and optional parameters.
+When defining functions, **we can specify required and optional parameters**.
 
-- **Required parameters:** Parameters that must receive an argument when the function is called.
-- **Optional parameters:** Parameters that have default values assigned in the function definition. If no argument is provided, the default value is used.
+>- *Required parameters: Parameters that must receive an argument when the function is called.
+>- Optional parameters: Parameters that have default values assigned in the function definition. If no argument is provided, the default value is used.
 
-For example:
+**For example:**
 
 ```python
 def greet(name, greeting="Hello"):
@@ -402,9 +399,9 @@ describe_product(price=12.99, name="Notebook")
 
 When documenting functions, it is good practice to use docstrings to explain the purpose of each parameter, including its expected value and whether it is optional.
 
-**Finally, we can collect an arbitrary number of arguments using asterisks:**
+Finally, **we can collect an arbitrary number of arguments using asterisks**:
 
-- One asterisk (`*args`) collects an arbitrary number of additional positional arguments into a tuple:
+- **One asterisk** (`*args`) collects an arbitrary number of additional positional arguments into a tuple:
 
 ```python
 def sandwich_content(*content):
@@ -418,7 +415,7 @@ sandwich_content("shawarma", "salad", "onions", "fries")
 
 ```
 
-- Two asterisks (`**kwargs`) collect an arbitrary number of additional keyword arguments into a dictionary:
+- **Two asterisks** (`**kwargs`) collect an arbitrary number of additional keyword arguments into a dictionary:
 
 ```python
 def make_car(car_manifacturer, car_model, **car_details):
@@ -441,26 +438,26 @@ print (car)
 ### Classes
 #### Object-Oriented Programming 
 
-Object-Oriented Programming (OOP) is a programming approach that organises code around **objects**, rather than relying exclusively on functions and sequences of instructions.
+**Object-Oriented Programming** (OOP) is a programming approach that organises code around **objects**, rather than relying exclusively on functions and sequences of instructions.
 
-Objects are created from **classes**, which act as blueprints defining their attributes (data) and methods (behaviour).
+Objects are created from **classes**, which act as blueprints defining their **attributes** (data) and **methods** (behaviour).
 
 Think of a class as a blueprint for a particular type of entity. It defines the common properties and behaviours that its objects can have.
 
-For example, a `Dog` class could define common attributes (properties) such as:
+**For example**, a `Dog` class could define **common attributes** (properties) such as:
 
-- **Name:** The dog's name.
-- **Legs:** The number of legs.
-- **Size:** The dog's physical size.
-- **Breed:** The dog's breed.
+>- Name: The dog's name.
+>- Legs: The number of legs.
+>- Size: The dog's physical size.
+>- Breed: The dog's breed.
 
-It could also define methods representing behaviour, such as:
+It could also define **methods** representing behaviour, such as:
 
-- `bark()`: Makes the dog bark.
-- `play()`: Represents the dog playing.
-- `roll_over()`: Makes the dog perform a roll-over.
+>- `bark()`: Makes the dog bark.
+>- `play()`: Represents the dog playing.
+>- `roll_over()`: Makes the dog perform a roll-over.
 
-From this blueprint, we can create individual dog objects (instances). Each instance follows the general structure defined by the class but has its own attribute values.
+From this blueprint, we can create individual dog objects (**instances**). Each instance follows the general structure defined by the class but has its own attribute values.
 
 For example, two dog instances could have access to the same attributes and methods while having different names, breeds, sizes and other characteristics.
 
@@ -531,15 +528,15 @@ class Dog:
 
 This can be done through two ways:
 
-1. Assign the instance to a variable
-```python
-dog1 = Dog("Mario", 3)
-```
-
-2. Create an instance without assigning it to a variable
-```python
-Dog("Mario", 3)
-```
+>1. Assign the instance to a variable
+>```python
+>dog1 = Dog("Mario", 3)
+>```
+>
+>2. Create an instance without assigning it to a variable
+>```python
+>Dog("Mario", 3)
+>```
 
 Both create an instance. The difference is whether the reference is retained or not.
 
