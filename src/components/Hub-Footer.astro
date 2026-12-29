@@ -1,10 +1,28 @@
       <style>
+/**========================
+1. Variables
+   =====================**/
+
+/**========================
+2. GLOBAL DEFAULTS 
+   =====================**/
+
+/**========================
+3. TYPOGRAPHY
+   =====================**/
+
+/**========================
+4. LAYOUT
+   =====================**/
 
         .footer-snippet {
             display: block;
-	        max-width: 1300px;
-            margin: 0px auto;
+            max-width: 1300px;
+            margin: auto;
         }
+/**========================
+5. COMPONENTS
+   =====================**/
 
         .footer-separator {
 		    display: block;
@@ -15,13 +33,29 @@
 		    border: 0;
 		    border-top: 1px solid #d4a5a5; 
         }
+
+/**========================
+6. RESPONSIVE DESIGN
+   =====================**/
+
+        @media (max-width: 815px) {
+
+          .footer-content-container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            align-items: center;
+            justify-content: None;
+          }
+        }
+
         .footer-content {
             display: flex;
             width: 100%;  
             background-color: var(--footer-bg);
             color: var(--footer-text);
             padding: 1rem 0;
-            justify-content: center;
+            /**justify-content: center;**/
         }
 
         .footer-content-container {
@@ -67,12 +101,12 @@
         }
         
         /* Media query for larger screens */
-        @media (min-width: 768px) {
+        /**      @media (min-width: 768px) {
             .footer-agency__bottom-container {
                 flex-direction: row;
                 justify-content: space-between;
             }
-        }
+        }**/
     </style>
     <footer class="footer-snippet" role="contentinfo">
     <hr/ class="footer-separator">
